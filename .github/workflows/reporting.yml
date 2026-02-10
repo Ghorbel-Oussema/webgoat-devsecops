@@ -65,7 +65,7 @@ jobs:
           PY
 
       - name: Upload report artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: reporting-exports
           path: out
